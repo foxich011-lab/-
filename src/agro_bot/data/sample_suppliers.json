@@ -1,0 +1,36 @@
+[
+  {
+    "name": "ООО АгроСоюз",
+    "supplier_type": "фермерское хозяйство",
+    "region": "Воронежская область",
+    "products": ["Пшеница 3 класс", "Ячмень кормовой"],
+    "contact": {
+      "phone": "+7 (473) 000-00-00",
+      "email": "sales@agrosoyuz.example",
+      "website": "https://agrosoyuz.example"
+    },
+    "notes": "Элеватор, погрузка в ж/д и авто"
+  },
+  {
+    "name": "СПК Северный",
+    "supplier_type": "агрохолдинг",
+    "region": "Курская область",
+    "products": ["Пшеница 3 класс", "Подсолнечник"],
+    "contact": {
+      "phone": "+7 (4712) 111-22-33",
+      "email": "export@severny.example"
+    },
+    "notes": "Сертификаты ISCC, поставка на экспорт"
+  },
+  {
+    "name": "АО ОмскЗерно",
+    "supplier_type": "элеватор",
+    "region": "Омская область",
+    "products": ["Ячмень кормовой", "Подсолнечник"],
+    "contact": {
+      "phone": "+7 (3812) 55-66-77",
+      "website": "https://omskzerno.example"
+    },
+    "notes": "Возможна очистка и фасовка"
+  }
+]

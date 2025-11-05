@@ -1,0 +1,43 @@
+[
+  {
+    "name": "Пшеница 3 класс",
+    "base_price": 18500,
+    "currency": "RUB",
+    "unit": "тонна",
+    "processing_costs": {
+      "очистка": 350,
+      "сушка": 600
+    },
+    "packaging_options": {
+      "мешки 50 кг": 800,
+      "биг-бэг": 520
+    }
+  },
+  {
+    "name": "Ячмень кормовой",
+    "base_price": 14200,
+    "currency": "RUB",
+    "unit": "тонна",
+    "processing_costs": {
+      "очистка": 320
+    },
+    "packaging_options": {
+      "насипь": 0,
+      "биг-бэг": 450
+    }
+  },
+  {
+    "name": "Подсолнечник",
+    "base_price": 27500,
+    "currency": "RUB",
+    "unit": "тонна",
+    "processing_costs": {
+      "очистка": 420,
+      "калибровка": 380
+    },
+    "packaging_options": {
+      "насипь": 0,
+      "биг-бэг": 650
+    }
+  }
+]
