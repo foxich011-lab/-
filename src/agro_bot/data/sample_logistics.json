@@ -1,0 +1,26 @@
+[
+  {
+    "origin": "Воронеж",
+    "destination": "Порт Новороссийск",
+    "mode": "авто",
+    "rate_per_ton": 2200,
+    "currency": "RUB",
+    "transit_days": 3
+  },
+  {
+    "origin": "Курск",
+    "destination": "Порт Санкт-Петербург",
+    "mode": "жд",
+    "rate_per_ton": 3100,
+    "currency": "RUB",
+    "transit_days": 5
+  },
+  {
+    "origin": "Омск",
+    "destination": "Порт Владивосток",
+    "mode": "жд",
+    "rate_per_ton": 5400,
+    "currency": "RUB",
+    "transit_days": 9
+  }
+]
